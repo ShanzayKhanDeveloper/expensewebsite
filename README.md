@@ -1,0 +1,1 @@
+this is a basic expense website which doesnt have a backend and is created to keep a track of expenses
